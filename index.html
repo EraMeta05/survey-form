@@ -1,0 +1,49 @@
+<DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <title>AlbaniaCodes</title>
+      <link rel="stylesheet" href="styles/index.css">
+    </head>
+    <body>
+      <h1 id="title">AlbaniaCodes Survey Form</h1>
+      <p id="description">Thank you for taking the time to help us improve!
+     <fieldset>
+      <form id="survey-form">
+      <label id="name-label">Name Info:</label>
+      <label for="name">Enter your name: <input id="name" type="text" placeholder="Name" required></label>
+      <label id="number-label">Age Info:</label>
+      <label for="number">Enter your age: <input id="number" type="number" min="13" max="120" placeholder="Age" required></label>
+       <label id="email-label">E-mail Info:</label>
+      <label for="email">Enter your email: <input id="email" type="email" placeholder="Email" required></label>
+     <fieldset>
+    <legend>Do you like AlbaniaCodes so far?</legend>
+    <label for="yes"><input id="yes" type="checkbox" value="yes" checked> Yes</label>
+    <label for="no"><input id="no" type="checkbox"
+    value="no" checked> No</label>
+    </fieldset>
+    <fieldset>
+      <legend>Would you like new challenges?</legend>
+      <label for="yes"><input id="yes" type="radio" name="new-challenges" class="inline" value="Yes" checked> Yes</label>
+      <label for="no"><input id="no" type="radio" name="new-challenges" class="inline" value="No" checked>  No</label>
+     </fieldset>
+     <fieldset>
+       <label for="dropdown">Would you reccomend AlbaniaCodes course to a friend?
+              <select id="dropdown" name="dropdown">
+                <option value="1">Definetly!</option>
+                <option value="2">Mabye...?</option>
+                <option value="3">No.</option>
+              </select>
+            </label>
+      </fieldset>
+      <fieldset>
+      <label for="write">What would you like to see improved?</label>
+      <textarea id="write" name="write" placeholder="Improvements... " rows="5" cols="30"></textarea>
+      </fieldset>
+      <button id="submit" type="submit">Submit</button>
+         </form>
+        </body>
+       </html>
+      
+     
+    
